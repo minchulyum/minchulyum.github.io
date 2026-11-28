@@ -48,7 +48,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
 <details>
   <summary markdown="span"><font color="blue"><b>Low Fertility Around the World: The Role of Social Norms</b></font><br>
   &nbsp;(with <a href="https://sites.google.com/view/kanato-nakakuni/" target="_blank">Kanato Nakakuni</a> and <a href="http://tertilt.vwl.uni-mannheim.de/" target="_blank">Michèle Tertilt</a>)<br>
-  &nbsp;Prepared for <font color="black"><i>Fertility in Decline: Interdisciplinary Perspectives on Reproductive Behavior, Policy, and Demographic Futures</i> (edited by James J. Heckman) </summary>
+  &nbsp;Prepared for <span class="journal">Fertility in Decline: Interdisciplinary Perspectives on Reproductive Behavior, Policy, and Demographic Futures</span> (edited by James J. Heckman) </summary>
    
   | **Abstract**          |
   |:---------------------------|
@@ -86,7 +86,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
 <details>
   <summary markdown="span"><font color="blue"><b>Economic Theories of Fertility Choice</b></font><br>
   &nbsp;(with <a href="https://www.anne-hannusch.com/" target="_blank">Anne Hannusch</a>)<br>
-  &nbsp;<font color="black"><i>Oxford Handbook of Fertility and Reproductive Health Economics</i> (edited by Kelly M. Jones and Damian Clarke), forthcoming</summary>
+  &nbsp;<span class="journal">Oxford Handbook of Fertility and Reproductive Health Economics</span> (edited by Kelly M. Jones and Damian Clarke), forthcoming</summary>
    
   | **Abstract**          |
   |:---------------------------|
@@ -101,7 +101,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
  <details>
   <summary markdown="span"><font color="blue"><b>Policy Concerns in an Era of Low Fertility: The Role of Social Comparisons and Intensive Parenting</b></font><br>
   &nbsp;(with <a href="https://lukasmahler.github.io/" target="_blank">Lukas Mahler</a> and <a href="http://tertilt.vwl.uni-mannheim.de/" target="_blank">Michèle Tertilt</a>)<br>
-  &nbsp;<font color="black"><i>Brookings Papers on Economic Activity</i>, 2025<br></summary>
+  &nbsp;<span class="journal">Brookings Papers on Economic Activity</span>, 2025</summary>
    
   | **Abstract**          |
   |:---------------------------|
@@ -115,7 +115,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
 <details>
   <summary markdown="span"><font color="blue"><b>Lifestyle Behaviors and Wealth-Health Gaps in Germany</b></font><br>
   &nbsp;(with <a href="https://lukasmahler.github.io/" target="_blank">Lukas Mahler</a>)<br>
-  &nbsp;<font color="black"><i>Econometrica</i>, 2024</font></summary>
+  &nbsp;<span class="journal">Econometrica</span>, 2024</summary>
   
   | **Abstract**          |
   |:---------------------------|
@@ -130,7 +130,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
 <details>
   <summary markdown="span"><font color="blue"><b>Status Externalities in Education and Low Birth Rates in Korea</b></font><br>
   &nbsp;(with <a href="https://sites.google.com/site/sekimphd/" target="_blank">Seongeun Kim</a> and <a href="http://tertilt.vwl.uni-mannheim.de/" target="_blank">Michèle Tertilt</a>)<br>
-  &nbsp;<font color="black"><i>American Economic Review</i>, 2024</font></summary>
+  &nbsp;<span class="journal">American Economic Review</span>, 2024</summary>
   
   | **Abstract**          |
   |:---------------------------|
@@ -145,7 +145,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
  <details>
   <summary markdown="span"><font color="blue"><b>Aggregate and Distributional Effects of School Closure Mitigation Policies: Public versus Private Education</b></font><br>
   &nbsp;(with <a href="https://lukasmahler.github.io/" target="_blank">Lukas Mahler</a>)<br>
-  &nbsp;<font color="black"><i>Economics Letters</i>, 2024</font></summary>
+  &nbsp;<span class="journal">Economics Letters</span>, 2024</summary>
   
   | **Abstract**          |
   |:---------------------------|
@@ -159,7 +159,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
  <details>
   <summary markdown="span"><font color="blue"><b>Aggregate and Intergenerational Implications of School Closures: A Quantitative Assessment</b></font><br>
   &nbsp;(with <a href="https://sites.google.com/site/youngsoojangecon/" target="_blank">Youngsoo Jang</a>)<br>
-  &nbsp;<font color="black"><i>American Economic Journal: Macroeconomics</i>, 2024</font></summary>
+  &nbsp;<span class="journal">American Economic Journal: Macroeconomics</span>, 2024</summary>
   
   | **Abstract**          |
   |:---------------------------|
@@ -173,7 +173,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
  <details>
   <summary markdown="span"><font color="blue"><b>Frisch Elasticities in a Model of Indivisible Labor Supply with Endogenous Workweek Length</b></font>
   
-  &nbsp;<font color="black"><i>Scandinavian Journal of Economics</i>, 2024</font></summary>
+  &nbsp;<span class="journal">Scandinavian Journal of Economics</span>, 2024</summary>
     
   | **Abstract**          |
   |:---------------------------|
@@ -187,7 +187,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
 <details>
   <summary markdown="span"><font color="blue"><b>Tax-and-Transfer Progressivity and Business Cycles</b></font><br>
   &nbsp;(with <a href="https://sites.google.com/site/youngsoojangecon/" target="_blank">Youngsoo Jang</a> and <a href="https://tkksnk.github.io/" target="_blank">Takeki Sunakawa</a>)<br>
-  &nbsp;<font color="black"><i>Quantitative Economics</i>, 2023</font></summary>
+  &nbsp;<span class="journal">Quantitative Economics</span>, 2023</summary>
     
   | **Abstract**          |
   |:---------------------------|
@@ -201,7 +201,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
 <details>
   <summary markdown="span"><font color="blue"><b>Parental Time Investment and Intergenerational Mobility</b></font>
   
-  &nbsp;<font color="black"><i>International Economic Review</i>, 2023</font></summary>
+  &nbsp;<span class="journal">International Economic Review</span>, 2023</summary>
     
   | **Abstract**          |
   |:---------------------------|
@@ -215,7 +215,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
 <details>
   <summary markdown="span"><font color="blue"><b>Nonlinear Occupations and Female Labor Supply Over Time</b></font><br>
   &nbsp;(with <a href="https://sites.google.com/site/youngsoojangecon/" target="_blank">Youngsoo Jang</a>)<br>
-  &nbsp;<font color="black"><i>Review of Economic Dynamics</i>, 2022</font></summary>
+  &nbsp;<span class="journal">Review of Economic Dynamics</span>, 2022</summary>
     
   | **Abstract**          |
   |:---------------------------|
@@ -229,7 +229,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
  <details>
   <summary markdown="span"><font color="blue"><b>Model Selection for Panel Data Models with Fixed Effects: A Simulation Study</b></font>
     
-  &nbsp;<font color="black"><i>Applied Economics Letters</i>, 2022</font></summary>
+  &nbsp;<span class="journal">Applied Economics Letters</span>, 2022</summary>
   
   | **Abstract**          |
   |:---------------------------|
@@ -243,7 +243,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
  <details>
   <summary markdown="span"><font color="blue"><b>General Equilibrium Feedback Regarding the Employment Effects of Labor Taxes</b></font>
     
-  &nbsp;<font color="black"><i>Macroeconomic Dynamics</i>, 2020</font></summary>
+  &nbsp;<span class="journal">Macroeconomic Dynamics</span>, 2020</summary>
   
   | **Abstract**          |
   |:---------------------------|
@@ -257,7 +257,7 @@ My research focuses primarily on macroeconomics and family economics, and I have
   <details>
   <summary markdown="span"><font color="blue"><b>On the Distribution of Wealth and Employment</b></font>
     
-  &nbsp;<font color="black"><i>Review of Economic Dynamics</i>, 2018</font></summary>
+  &nbsp;<span class="journal">Review of Economic Dynamics</span>, 2018</summary>
   
   | **Abstract**          |
   |:---------------------------|
